@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Hi Tim, welcome</title>
+  <style>
+    :root { --ink: #24272b; --muted: #626870; --line: #dce0e4; --surface: #f5f6f7; --accent: #eee9fa; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #f7f8f9;
+      color: var(--ink);
+      font: 18px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 48px 56px;
+      max-width: 560px;
+      width: calc(100% - 32px);
+      text-align: center;
+    }
+    .eyebrow { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; color: var(--muted); margin-bottom: 16px; }
+    h1 { font-size: 44px; letter-spacing: -1.5px; margin: 0 0 12px; }
+    p { margin: 0; color: var(--muted); }
+    .badge { display: inline-block; margin-top: 28px; padding: 8px 14px; border-radius: 999px; background: var(--accent); font-size: 13px; color: var(--ink); }
+    @media (prefers-color-scheme: dark) {
+      body { background: #121417; color: #e9ebee; }
+      main { background: #1b1e22; border-color: #2c3137; }
+      p { color: #a3a9b1; }
+      .badge { background: #2d2642; color: #e9ebee; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Github storage</div>
+    <h1>Hi Tim, welcome.</h1>
+    <p>Your first page, built together with Claude on 3 December 2026.</p>
+    <span class="badge">Test build · everything works</span>
+  </main>
+</body>
+</html>
